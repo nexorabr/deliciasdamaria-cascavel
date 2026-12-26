@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Delícias da Maria · Bolos e salgados em Cascavel</title>
+<meta name="description" content="Bolos e salgados da Delícias da Maria, em Cascavel. Monte seu pedido e envie pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vinho:#3a0d14;--cereja:#c8102e;--ouro:#e0ab4a;--creme:#fbf1e3;--verde:#1f4a32;--tinta:#2a1015;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Schibsted Grotesk',system-ui,sans-serif;background:var(--creme);color:var(--tinta);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+section,footer{padding:64px var(--m)}
+.wrap{max-width:1120px;margin:0 auto}
+.btn{display:inline-block;background:var(--ouro);color:var(--vinho);font-weight:700;padding:16px 26px;border-radius:6px;text-decoration:none;font-size:17px;text-align:center}
+.btn.verde{background:var(--verde);color:#fff}
+.rot{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:14px;color:var(--cereja)}
+.escuro .rot{color:var(--ouro)}
+.escuro{background:var(--vinho);color:var(--creme)}
+/* topo */
+.topo{padding:0;background:var(--vinho);color:var(--creme);display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{aspect-ratio:4/5;max-height:640px;overflow:hidden;position:relative}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.topo .foto:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,var(--vinho))}
+.topo .txt{padding:8px var(--m) 56px}
+.topo .marca{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ouro);font-weight:700;margin-bottom:14px}
+.topo h1{font-size:clamp(40px,11.5vw,76px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--ouro)}
+.topo p{max-width:30em;margin-bottom:26px;font-size:18px;color:#f1dcc9}
+.topo .bt{display:flex;flex-wrap:wrap;gap:12px}
+.topo .bt .btn.out{background:transparent;color:var(--creme);border:2px solid var(--creme)}
+.fita{height:14px;background:repeating-linear-gradient(90deg,var(--cereja) 0 28px,var(--verde) 28px 56px,var(--ouro) 56px 62px)}
+.nota{background:var(--ouro);color:var(--vinho);padding:22px var(--m);text-align:center;font-weight:700}
+.nota b{font-family:'Fraunces',serif;font-size:34px;margin-right:8px;vertical-align:-3px}
+/* vitrine */
+.vitrine h2,.galeria h2,.pedido h2,.duv h2,.hor h2,.dep h2{font-size:clamp(34px,9vw,54px);margin-bottom:12px}
+.vitrine .sub{margin-bottom:34px;max-width:32em}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:8px 8px 0 var(--cereja);border:2px solid var(--vinho)}
+.card .pic{aspect-ratio:4/4.4;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .in{padding:20px 20px 24px}
+.card h3{font-size:27px;margin-bottom:8px}
+.card p{margin-bottom:18px;color:#5a3a3f}
+.card .btn{width:100%}
+.card:nth-child(even){box-shadow:8px 8px 0 var(--verde)}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}section,footer{padding:96px 40px}.topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:620px}.topo .foto{aspect-ratio:auto;max-height:none;order:2}.topo .foto:after{display:none}.topo .txt{align-self:center;padding:60px 48px 60px 40px}}
+/* frase */
+.frase{background:var(--verde);color:var(--creme);text-align:center;padding:84px var(--m)}
+.frase p{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(30px,8vw,54px);line-height:1.12;max-width:16em;margin:0 auto}
+.frase small{display:block;margin-top:22px;color:var(--ouro);letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-size:13px}
+/* galeria */
+.galeria .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:28px}
+.galeria .grid .pic{border-radius:8px;overflow:hidden}
+.galeria .grid img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+@media(min-width:760px){.galeria .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.pedido form{background:var(--creme);color:var(--tinta);border-radius:10px;padding:24px 20px;margin-top:26px;max-width:640px}
+.pedido fieldset{border:0;padding:0;margin-bottom:18px;display:grid;gap:10px}
+.pedido legend{font-family:'Fraunces',serif;font-weight:800;font-size:24px;margin-bottom:12px}
+.pedido fieldset label{display:block;padding:14px 16px;border:2px solid #d9c6b0;border-radius:8px;cursor:pointer;font-weight:500}
+.pedido fieldset label:has(input[type=checkbox]:checked){background:var(--cereja);border-color:var(--cereja);color:#fff}
+.pedido fieldset label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+.pedido input[type=checkbox]{margin-right:10px;accent-color:var(--vinho);width:18px;height:18px;vertical-align:-3px}
+.pedido input[type=text]{width:100%;padding:14px;border:2px solid #d9c6b0;border-radius:8px;font:inherit;margin:8px 0 16px;background:#fff}
+.pedido [data-msg]{background:#f3e5d0;padding:14px;border-radius:8px;font-size:15px;margin-bottom:18px}
+.pedido .btn{width:100%}
+.pedido p.l{max-width:34em;color:#e9cdb8}
+/* duvidas */
+.duv details{border-top:2px solid var(--vinho);padding:18px 0}
+.duv details:last-child{border-bottom:2px solid var(--vinho)}
+.duv summary{font-family:'Fraunces',serif;font-weight:800;font-size:22px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.duv summary::after{content:"+";color:var(--cereja);font-size:28px;line-height:1}
+.duv details[open] summary::after{content:"–"}
+.duv details p{margin-top:12px;max-width:36em}
+.duv .lista{margin-top:28px}
+/* dep */
+.dep{background:var(--verde);color:var(--creme)}
+.dep .rot{color:var(--ouro)}
+.dep blockquote{background:var(--creme);color:var(--tinta);padding:24px;border-radius:10px;margin-top:18px;font-size:18px}
+.dep cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:15px;color:var(--cereja)}
+.dep .est{color:#b07a10;letter-spacing:3px;font-size:18px;display:block;margin-bottom:8px}
+.depg{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+@media(min-width:760px){.depg{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+/* horario */
+.hor .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;margin-top:24px}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:12px 0;border-bottom:1px solid #d9c6b0}
+.hor td:last-child{text-align:right;font-weight:700}
+.hor .end{font-size:20px;margin-bottom:18px}
+@media(min-width:760px){.hor .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--vinho);color:#e9cdb8;font-size:15px;padding-bottom:110px;text-align:center}
+footer b{font-family:'Fraunces',serif;font-size:24px;color:var(--creme);display:block;margin-bottom:6px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+.fixo .btn{display:block;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:760px){.fixo{left:auto;width:300px}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style>
+</head>
+<body>
+<header class="topo">
+ <div class="foto" data-abre="0"><img src="img/topo.jpg" width="1000" height="1358" alt="Bolo de Natal com cerejas, bolinhas douradas e fita xadrez"></div>
+ <div class="txt">
+  <p class="marca" data-abre="1">Cascavel · Paraná</p>
+  <h1 data-abre="2">Bolos e salgados da <em>Delícias da Maria</em></h1>
+  <p data-abre="3">Bolos para as datas especiais e salgados para o dia a dia. Escolha o que você quer e mande o pedido direto no WhatsApp.</p>
+  <div class="bt" data-abre="4" data-cta-topo>
+   <a class="btn" data-btn href="#pedido">Monte seu pedido</a>
+   <a class="btn out" data-btn href="#vitrine">Ver os bolos</a>
+  </div>
+ </div>
+</header>
+<div class="fita"></div>
+<div class="nota"><b>4,9</b> nota no Google · 151 avaliações</div>
+
+<section class="vitrine" id="vitrine">
+ <div class="wrap">
+  <p class="rot">Vitrine</p>
+  <h2>O que tem na casa</h2>
+  <p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Valores e disponibilidade a gente combina na conversa.</p>
+  <div class="cards">
+   <article class="card" data-entra="sobe"><div class="pic"><img src="img/c-natal.jpg" width="1000" height="714" loading="lazy" alt="Bolo de Natal com fita xadrez e cerejas"></div><div class="in"><h3>Bolo de Natal</h3><p>Cerejas, bolinhas douradas e uma fita xadrez no laço. Para a mesa de Natal.</p><a class="btn pede" data-btn data-item="o Bolo de Natal com cerejas" href="https://wa.me/5545998108414">Pedir este</a></div></article>
+   <article class="card" data-entra="sobe"><div class="pic"><img src="img/c-salgados.jpg" width="1000" height="692" loading="lazy" alt="Cesto de salgados fritos com dois molhos"></div><div class="in"><h3>Salgadinhos fritos</h3><p>Salgados fritos na cesta, com dois molhinhos para acompanhar.</p><a class="btn pede" data-btn data-item="salgadinhos fritos" href="https://wa.me/5545998108414">Pedir este</a></div></article>
+   <article class="card" data-entra="sobe"><div class="pic"><img src="img/c-manga.jpg" width="1000" height="1071" loading="lazy" alt="Bolo branco com flor amarela no topo"></div><div class="in"><h3>Bolo com flor amarela</h3><p>Cobertura branca em ondas e uma flor amarela no topo.</p><a class="btn pede" data-btn data-item="o Bolo com flor amarela" href="https://wa.me/5545998108414">Pedir este</a></div></article>
+   <article class="card" data-entra="sobe"><div class="pic"><img src="img/c-choc.jpg" width="1000" height="1143" loading="lazy" alt="Fatia de bolo de chocolate com morango"></div><div class="in"><h3>Bolo de chocolate com morango</h3><p>Camadas de chocolate e morangos por cima.</p><a class="btn pede" data-btn data-item="o Bolo de chocolate com morango" href="https://wa.me/5545998108414">Pedir este</a></div></article>
+   <article class="card" data-entra="sobe"><div class="pic"><img src="img/c-morango.jpg" width="903" height="1000" loading="lazy" alt="Fatia de bolo de morango"></div><div class="in"><h3>Bolo de morango</h3><p>Fatia cheia de morangos entre as camadas, com chantilly.</p><a class="btn pede" data-btn data-item="o Bolo de morango" href="https://wa.me/5545998108414">Pedir este</a></div></article>
+   <article class="card" data-entra="sobe"><div class="pic"><img src="img/c-decorado.jpg" width="1000" height="1000" loading="lazy" alt="Bolo decorado com morangos frescos"></div><div class="in"><h3>Bolo decorado com morangos</h3><p>Morangos frescos na cobertura, para festa e comemoração.</p><a class="btn pede" data-btn data-item="o Bolo decorado com morangos" href="https://wa.me/5545998108414">Pedir este</a></div></article>
+  </div>
+ </div>
+</section>
+
+<div class="frase"><p data-palavras>Bolo de data especial e salgado de todo dia, com muito capricho.</p><small>Delícias da Maria</small></div>
+
+<section class="galeria">
+ <div class="wrap">
+  <p class="rot">Galeria</p>
+  <h2>De pertinho</h2>
+  <div class="grid">
+   <div class="pic" data-entra="foto"><div class="pic"><img src="img/g1.jpg" width="1000" height="700" loading="lazy" alt="Cerejas e bolinhas douradas sobre o chantilly"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic"><img src="img/g2.jpg" width="1000" height="800" loading="lazy" alt="Molhos e copo ao lado dos salgados"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic"><img src="img/g3.jpg" width="1000" height="708" loading="lazy" alt="Flor amarela sobre o bolo"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic"><img src="img/g4.jpg" width="1000" height="707" loading="lazy" alt="Bolo de chocolate com morangos no topo"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic"><img src="img/g5.jpg" width="903" height="700" loading="lazy" alt="Bolo de morango com chantilly"></div></div>
+   <div class="pic" data-entra="foto"><div class="pic"><img src="img/g6.jpg" width="1000" height="714" loading="lazy" alt="Base do bolo decorado com morangos"></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="pedido escuro" id="pedido">
+ <div class="wrap">
+  <p class="rot">Monte o pedido</p>
+  <h2>O que vai hoje?</h2>
+  <p class="l">Marque o que você quer e a mensagem se escreve sozinha. Você só confere e envia.</p>
+  <form data-pedido="5545998108414" data-oi="Oi, Delícias da Maria! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e para quando fica pronto?">
+   <fieldset><legend>Escolha os itens</legend>
+    <label><input type="checkbox" value="Bolo de Natal" checked>Bolo de Natal</label>
+    <label><input type="checkbox" value="Salgadinhos fritos">Salgadinhos fritos</label>
+    <label><input type="checkbox" value="Bolo com flor amarela">Bolo com flor amarela</label>
+    <label><input type="checkbox" value="Bolo de chocolate com morango">Bolo de chocolate com morango</label>
+    <label><input type="checkbox" value="Bolo de morango">Bolo de morango</label>
+    <label><input type="checkbox" value="Bolo decorado com morangos">Bolo decorado com morangos</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+   <p data-msg aria-live="polite">Oi, Delícias da Maria! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn verde" data-btn data-envia href="https://wa.me/5545998108414" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv">
+ <div class="wrap">
+  <p class="rot">Dúvidas</p>
+  <h2>Antes de pedir</h2>
+  <div class="lista">
+   <details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e toque em enviar. A conversa abre no WhatsApp da Delícias da Maria com a mensagem pronta.</p></details>
+   <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details>
+   <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp para saber como combinar a retirada ou a entrega.</p></details>
+   <details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 8h às 12h e das 13h30 às 18h30. Sábado, das 8h às 18h30. Domingo, das 9h às 16h.</p></details>
+   <details><summary>Onde fica?</summary><p>Av. Curió, 815, bairro Floresta, Cascavel - PR.</p></details>
+   <details><summary>Posso encomendar para uma data especial?</summary><p>Pergunte no WhatsApp: conte a data e o que você imagina, e a gente combina.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="hor escuro">
+ <div class="wrap">
+  <p class="rot">Horário e endereço</p>
+  <h2>Venha nos visitar</h2>
+  <div class="cols">
+   <div>
+    <p class="end">Av. Curió, 815<br>Floresta · Cascavel - PR<br>CEP 85814-750</p>
+    <a class="btn" data-btn href="https://wa.me/5545998108414" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+   </div>
+   <table>
+    <tr><td>Segunda a sexta</td><td>8h–12h · 13h30–18h30</td></tr>
+    <tr><td>Sábado</td><td>8h–18h30</td></tr>
+    <tr><td>Domingo</td><td>9h–16h</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="dep">
+ <div class="wrap">
+  <p class="rot">No Google</p>
+  <h2>Quem deu 5 estrelas</h2>
+  <div class="depg">
+   <blockquote><span class="est">★★★★★</span>Uma delícia, bolos super recheados e fresquinhos, excelente qualidade e atendimento! Recomendo demais!<cite>Joseane A. · no Google</cite></blockquote>
+   <blockquote><span class="est">★★★★★</span>Sem dúvidas o melhor bolo e salgados de cascavel ❤️ muito capricho e qualidade. Atendimento nota 1000<cite>Franciele A. · no Google</cite></blockquote>
+   <blockquote><span class="est">★★★★★</span>O bolo ficou lindo, muito bem feito e estava uma delícia! Tudo preparado com muito capricho, carinho e atenção aos detalhes. Adorei o resultado e super recomendo! ❤️<cite>Gabriely T. · no Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<footer><b>Delícias da Maria</b>Bolos e salgados · Cascavel - PR · @deliciiasdamaria</footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Monte seu pedido</a></div>
+<script>
+document.querySelectorAll('.pede').forEach(function(a){a.href='https://wa.me/5545998108414?text='+encodeURIComponent('Oi, Delícias da Maria! Vim pelo site e quero '+a.dataset.item+'. Qual o valor e para quando fica pronto?');a.target='_blank';a.rel='noopener'});
+var f=document.getElementById('fixo');addEventListener('scroll',function(){f.classList.toggle('on',scrollY>700)},{passive:true});
+</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
